@@ -5,5 +5,7 @@ guess = int(input("Guess a number (1-100): "))
 
 if guess == answer:
     print("Correct!")
+elif guess > answer:
+    print("太大！")
 else:
-    print("Wrong! The answer was", answer)
+    print("太小！")

@@ -5,3 +5,4 @@
 執行方式:在終端機輸入 `python guess.py`
 
 A yutaaa393、B nka925
+玩法:在終端機輸入 python guess.py 執行
